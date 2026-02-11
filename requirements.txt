@@ -1,0 +1,5 @@
+yt-dlp
+demucs
+pydub
+webrtcvad-wheels
+numpy
